@@ -1,0 +1,21 @@
+{
+  "dataset": "rice",
+  "raw": 3810,
+  "removed": 0,
+  "clean": 3810,
+  "features": [
+    "Area",
+    "Perimeter",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Convex_Area",
+    "Extent"
+  ],
+  "n_features": 7,
+  "source_sha256": "a0d9b19693f0bde9a59a6a6e886df0456008fab1c3a406178a76e7c4440e95b3",
+  "sha256": "2dd5a1bcbfb4a53fbcad5a69a2f5e0d039e64f620e1c44fbce15f96437907600",
+  "labels_sha256": "2b8f5be711fd7e7f33c42d9aad9d52a805d39532d08a506525d31d8f4cff6235",
+  "fingerprint": "decimal_exact_before_float64",
+  "group_id_present": false
+}

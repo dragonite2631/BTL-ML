@@ -1,0 +1,13 @@
+{
+  "dataset": "dry_bean",
+  "uci_id": 602,
+  "url": "https://archive.ics.uci.edu/static/public/602/data.csv",
+  "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=602",
+  "doi": "10.24432/C50S4B",
+  "license": "CC BY 4.0",
+  "retrieved_utc": "2026-12-04T17:22:55+00:00",
+  "source_format": "csv",
+  "data_bytes": 2484757,
+  "sha256": "c91a086bb4357e69409d23287ec22be1be9512145cead1d8ca988c918be38fcb",
+  "metadata_sha256": "17e69b11f23e6c898cc8413ca1adb595503fcee430aae34d5c90ee377e71e58e"
+}

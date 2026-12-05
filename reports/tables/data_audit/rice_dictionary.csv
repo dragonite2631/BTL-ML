@@ -1,0 +1,9 @@
+dataset,column,role,type,unit,description,source
+rice,Area,Feature,Integer,px,Returns the number of pixels within the boundaries of the rice grain,https://archive.ics.uci.edu/api/dataset?id=545
+rice,Perimeter,Feature,Continuous,px,Calculates the circumference by calculating the distance between pixels around the boundaries of the rice grain,https://archive.ics.uci.edu/api/dataset?id=545
+rice,Major_Axis_Length,Feature,Continuous,,"The longest line that can be drawn on the rice grain, i.e. the main axis distance, gives",https://archive.ics.uci.edu/api/dataset?id=545
+rice,Minor_Axis_Length,Feature,Continuous,,"The shortest line that can be drawn on the rice grain, i.e. the small axis distance, gives",https://archive.ics.uci.edu/api/dataset?id=545
+rice,Eccentricity,Feature,Continuous,,"It measures how round the ellipse, which has the same moments as the rice grain, is",https://archive.ics.uci.edu/api/dataset?id=545
+rice,Convex_Area,Feature,Integer,,Returns the pixel count of the smallest convex shell of the region formed by the rice grain,https://archive.ics.uci.edu/api/dataset?id=545
+rice,Extent,Feature,Continuous,,Returns the ratio of the region formed by the rice grain to the bounding box,https://archive.ics.uci.edu/api/dataset?id=545
+rice,Class,Target,Binary,,Cammeo and Osmancik,https://archive.ics.uci.edu/api/dataset?id=545

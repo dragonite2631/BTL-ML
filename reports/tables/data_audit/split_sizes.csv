@@ -1,0 +1,4 @@
+dataset,clean,train,val,test
+rice,3810,2438,610,762
+dry_bean,13543,8667,2167,2709
+raisin,900,576,144,180

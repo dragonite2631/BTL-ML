@@ -1,0 +1,17 @@
+feature,mean_abs_shap
+Compactness,0.5844312
+Perimeter,0.5162347
+ShapeFactor1,0.47830483
+ConvexArea,0.43128318
+MinorAxisLength,0.3899722
+Area,0.36328682
+Roundness,0.29437703
+ShapeFactor4,0.27057618
+MajorAxisLength,0.2531249
+AspectRatio,0.20078811
+Solidity,0.16853298
+ShapeFactor2,0.1276494
+Extent,0.10990355
+ShapeFactor3,4.5850006e-06
+EquivDiameter,0.0
+Eccentricity,0.0

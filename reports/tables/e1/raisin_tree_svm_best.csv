@@ -1,0 +1,5 @@
+dataset,experiment,model,config_id,split_id,seed,hardware,package_version,params,n_folds,macro_f1,sd_fold,accuracy,n_configs,n_fits
+raisin,E1,dt,dba1ce7d851ac6a1,df965d9fd8605dd9588bdd274721ac5a17a0c5bf25b1618b0a32d9e4ab93fb8f,42,CPU AMD64 (4 threads),1.9.1,"{""max_depth"": 6, ""min_samples_leaf"": 5}",5,0.8539434254996611,0.02531409089213449,0.8541079460269867,8,40
+raisin,E1,rf,4fc79dcc428684f9,df965d9fd8605dd9588bdd274721ac5a17a0c5bf25b1618b0a32d9e4ab93fb8f,42,CPU AMD64 (4 threads),1.9.1,"{""max_depth"": 10, ""min_samples_leaf"": 1}",5,0.8504070668145941,0.021360488394013024,0.8506446776611695,6,30
+raisin,E1,svm,df409358ff40da10,df965d9fd8605dd9588bdd274721ac5a17a0c5bf25b1618b0a32d9e4ab93fb8f,42,CPU AMD64 (4 threads),1.9.1,"{""C"": 10, ""gamma"": 0.01, ""kernel"": ""rbf""}",5,0.8692753708425187,0.03030858740022229,0.8697301349325338,12,60
+raisin,E1,xgb,22d535cc85a4af74,df965d9fd8605dd9588bdd274721ac5a17a0c5bf25b1618b0a32d9e4ab93fb8f,42,CPU AMD64 (4 threads),3.4.1,"{""learning_rate"": 0.03, ""max_depth"": 3}",5,0.8467037311191803,0.02727870924542378,0.8471514242878561,4,20

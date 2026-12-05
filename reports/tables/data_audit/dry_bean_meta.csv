@@ -1,0 +1,8 @@
+dataset,label,encoded_label,raw,removed,clean
+dry_bean,BARBUNYA,0,1322,0,1322
+dry_bean,BOMBAY,1,522,0,522
+dry_bean,CALI,2,1630,0,1630
+dry_bean,DERMASON,3,3546,0,3546
+dry_bean,HOROZ,4,1928,68,1860
+dry_bean,SEKER,5,2027,0,2027
+dry_bean,SIRA,6,2636,0,2636

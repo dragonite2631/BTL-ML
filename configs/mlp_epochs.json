@@ -1,0 +1,17 @@
+{
+  "rice": {
+    "config": "h32_16_d0",
+    "split_id": "8d266efa6bf51c4b8cb4bb48cbe05f3275f29d429d247acb556f58bd5903697b",
+    "epochs": 11
+  },
+  "dry_bean": {
+    "config": "h32_16_d0",
+    "split_id": "44218e0818ee872f8db4e440d9c380e681cf17a68731944db54c0cc3c4877794",
+    "epochs": 52
+  },
+  "raisin": {
+    "config": "h32_16_d0",
+    "split_id": "df965d9fd8605dd9588bdd274721ac5a17a0c5bf25b1618b0a32d9e4ab93fb8f",
+    "epochs": 30
+  }
+}

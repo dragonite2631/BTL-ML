@@ -1,0 +1,13 @@
+{
+  "dataset": "raisin",
+  "uci_id": 850,
+  "url": "https://archive.ics.uci.edu/static/public/850/data.csv",
+  "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=850",
+  "doi": "10.24432/C5660T",
+  "license": "CC BY 4.0",
+  "retrieved_utc": "2026-12-04T17:22:59+00:00",
+  "source_format": "csv",
+  "data_bytes": 69117,
+  "sha256": "175ecbc52d351e0e0d9aa00605de09425b3a4826c5db294fabcbc24bcba955ab",
+  "metadata_sha256": "c7f7d34bc46d888ce1499f692ffc0da0220f0c442cd90e9f0cacd773b3c88fb6"
+}

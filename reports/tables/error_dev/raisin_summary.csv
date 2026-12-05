@@ -1,0 +1,2 @@
+dataset,winner,baseline,macro_f1,baseline_f1,delta,wins,total,errors,fixed,new_errors
+raisin,log_svm,svm,0.8693730913326103,0.8692753708425187,9.772049009151295e-05,1,576,75,2,2

@@ -1,0 +1,21 @@
+{
+  "dataset": "raisin",
+  "raw": 900,
+  "removed": 0,
+  "clean": 900,
+  "features": [
+    "Area",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "Eccentricity",
+    "ConvexArea",
+    "Extent",
+    "Perimeter"
+  ],
+  "n_features": 7,
+  "source_sha256": "175ecbc52d351e0e0d9aa00605de09425b3a4826c5db294fabcbc24bcba955ab",
+  "sha256": "cf23f1a60d74a9ac174b7311e50e4e4357925f70fb5dea590b4fcd11b3b5a4dd",
+  "labels_sha256": "5cbfd75d9f109a7e14e8952b9e4bfbbf000f5e626f65ded2ea3ee0b761d05437",
+  "fingerprint": "decimal_exact_before_float64",
+  "group_id_present": false
+}

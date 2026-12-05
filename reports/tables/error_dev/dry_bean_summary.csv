@@ -1,0 +1,2 @@
+dataset,winner,baseline,macro_f1,baseline_f1,delta,wins,total,errors,fixed,new_errors
+dry_bean,svm,svm,0.9431332412761911,0.9431332412761911,0.0,0,8667,599,0,0

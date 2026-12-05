@@ -1,0 +1,16 @@
+feature_a,feature_b,pearson_r
+Area,ConvexArea,0.9999387226601477
+Compactness,ShapeFactor3,0.9986911280725326
+Perimeter,EquivDiameter,0.9917201300298835
+AspectRatio,Compactness,-0.9877499993984894
+ConvexArea,EquivDiameter,0.9853591235613499
+Area,EquivDiameter,0.9851044681622111
+Eccentricity,ShapeFactor3,-0.9809905740150753
+AspectRatio,ShapeFactor3,-0.9786992705553693
+Perimeter,MajorAxisLength,0.977788374069423
+Eccentricity,Compactness,-0.9702612243500763
+Perimeter,ConvexArea,0.9685279200764846
+Area,Perimeter,0.9675853279318174
+MajorAxisLength,EquivDiameter,0.9625800347441297
+Area,MinorAxisLength,0.9519529587128298
+MinorAxisLength,ConvexArea,0.9517081269774248

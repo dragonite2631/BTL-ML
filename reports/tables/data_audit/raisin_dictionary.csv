@@ -1,0 +1,9 @@
+dataset,column,role,type,unit,description,source
+raisin,Area,Feature,Integer,,Số pixel trong biên của hạt.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,MajorAxisLength,Feature,Continuous,,Độ dài trục lớn của ellipse tương đương.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,MinorAxisLength,Feature,Continuous,,Độ dài trục nhỏ của ellipse tương đương.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,Eccentricity,Feature,Continuous,,Độ lệch tâm của ellipse tương đương.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,ConvexArea,Feature,Integer,,Số pixel trong bao lồi của hạt.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,Extent,Feature,Continuous,,Tỷ số diện tích hạt trên diện tích hộp giới hạn.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,Perimeter,Feature,Continuous,,Độ dài đường biên của hạt.,https://dergipark.org.tr/en/download/article-file/1227592#page=4
+raisin,Class,Target,Categorical,,Kecimen and Besni raisin.,https://archive.ics.uci.edu/api/dataset?id=850

@@ -1,0 +1,3 @@
+dataset,label,encoded_label,raw,removed,clean
+raisin,Besni,0,450,0,450
+raisin,Kecimen,1,450,0,450

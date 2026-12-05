@@ -1,0 +1,18 @@
+dataset,column,role,type,unit,description,source
+dry_bean,Area,Feature,Integer,pixels,The area of a bean zone and the number of pixels within its boundaries,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Perimeter,Feature,Continuous,,Bean circumference is defined as the length of its border.,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,MajorAxisLength,Feature,Continuous,,The distance between the ends of the longest line that can be drawn from a bean,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,MinorAxisLength,Feature,Continuous,,The longest line that can be drawn from the bean while standing perpendicular to the main axis,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,AspectRatio,Feature,Continuous,,Defines the relationship between MajorAxisLength and MinorAxisLength,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Eccentricity,Feature,Continuous,,Eccentricity of the ellipse having the same moments as the region,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,ConvexArea,Feature,Integer,,Number of pixels in the smallest convex polygon that can contain the area of a bean seed,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,EquivDiameter,Feature,Continuous,,Equivalent diameter: The diameter of a circle having the same area as a bean seed area,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Extent,Feature,Continuous,,The ratio of the pixels in the bounding box to the bean area,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Solidity,Feature,Continuous,,Also known as convexity. The ratio of the pixels in the convex shell to those found in beans.,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Roundness,Feature,Continuous,,Calculated with the following formula: (4piA)/(P^2),https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Compactness,Feature,Continuous,Ed/L,Measures the roundness of an object,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,ShapeFactor1,Feature,Continuous,,,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,ShapeFactor2,Feature,Continuous,,,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,ShapeFactor3,Feature,Continuous,,,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,ShapeFactor4,Feature,Continuous,,,https://archive.ics.uci.edu/api/dataset?id=602
+dry_bean,Class,Target,Categorical,,"(Seker, Barbunya, Bombay, Cali, Dermosan, Horoz and Sira)",https://archive.ics.uci.edu/api/dataset?id=602

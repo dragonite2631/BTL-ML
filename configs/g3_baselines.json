@@ -1,0 +1,117 @@
+{
+  "selection": "mean_fold_macro_f1",
+  "meta_C": [
+    0.1,
+    1,
+    10
+  ],
+  "inner_folds": 3,
+  "seed": 42,
+  "datasets": {
+    "rice": {
+      "split_id": "8d266efa6bf51c4b8cb4bb48cbe05f3275f29d429d247acb556f58bd5903697b",
+      "models": {
+        "dummy": {
+          "strategy": "stratified"
+        },
+        "lr": {
+          "C": 1
+        },
+        "gnb": {
+          "var_smoothing": 1e-11
+        },
+        "knn": {
+          "n_neighbors": 15,
+          "weights": "uniform"
+        },
+        "dt": {
+          "max_depth": 3,
+          "min_samples_leaf": 5
+        },
+        "rf": {
+          "max_depth": 10,
+          "min_samples_leaf": 1
+        },
+        "svm": {
+          "C": 10,
+          "kernel": "linear"
+        },
+        "xgb": {
+          "learning_rate": 0.03,
+          "max_depth": 3
+        }
+      }
+    },
+    "dry_bean": {
+      "split_id": "44218e0818ee872f8db4e440d9c380e681cf17a68731944db54c0cc3c4877794",
+      "models": {
+        "dummy": {
+          "strategy": "stratified"
+        },
+        "lr": {
+          "C": 1
+        },
+        "gnb": {
+          "var_smoothing": 1e-11
+        },
+        "knn": {
+          "n_neighbors": 7,
+          "weights": "distance"
+        },
+        "dt": {
+          "max_depth": 12,
+          "min_samples_leaf": 5
+        },
+        "rf": {
+          "max_depth": null,
+          "min_samples_leaf": 3
+        },
+        "svm": {
+          "C": 1,
+          "gamma": 0.1,
+          "kernel": "rbf"
+        },
+        "xgb": {
+          "learning_rate": 0.03,
+          "max_depth": 6
+        }
+      }
+    },
+    "raisin": {
+      "split_id": "df965d9fd8605dd9588bdd274721ac5a17a0c5bf25b1618b0a32d9e4ab93fb8f",
+      "models": {
+        "dummy": {
+          "strategy": "stratified"
+        },
+        "lr": {
+          "C": 0.1
+        },
+        "gnb": {
+          "var_smoothing": 1e-11
+        },
+        "knn": {
+          "n_neighbors": 15,
+          "weights": "distance"
+        },
+        "dt": {
+          "max_depth": 6,
+          "min_samples_leaf": 5
+        },
+        "rf": {
+          "max_depth": 10,
+          "min_samples_leaf": 1
+        },
+        "svm": {
+          "C": 10,
+          "gamma": 0.01,
+          "kernel": "rbf"
+        },
+        "xgb": {
+          "learning_rate": 0.03,
+          "max_depth": 3
+        }
+      }
+    }
+  },
+  "e1_sha256": "91fe2acaafb54e376655e84bb28ec6a7f06f7cd96e0f57836f3c28ccd05cc157"
+}

@@ -1,0 +1,5 @@
+dataset,experiment,model,config_id,split_id,seed,hardware,package_version,params,n_folds,macro_f1,sd_fold,accuracy,n_configs,n_fits
+rice,E1,dummy,0f5a6ed62e1f1c88,8d266efa6bf51c4b8cb4bb48cbe05f3275f29d429d247acb556f58bd5903697b,42,CPU AMD64 (4 threads),1.9.1,"{""strategy"": ""stratified""}",5,0.47675632785534516,0.000534820018475594,0.48605463358804324,2,10
+rice,E1,lr,462e04f91b187ee7,8d266efa6bf51c4b8cb4bb48cbe05f3275f29d429d247acb556f58bd5903697b,42,CPU AMD64 (4 threads),1.9.1,"{""C"": 1}",5,0.932112182377864,0.008286331686033441,0.9335535395697983,3,15
+rice,E1,gnb,7fe0efd3534a921f,8d266efa6bf51c4b8cb4bb48cbe05f3275f29d429d247acb556f58bd5903697b,42,CPU AMD64 (4 threads),1.9.1,"{""var_smoothing"": 1e-11}",5,0.922413845823437,0.009192915480350575,0.9241180529841451,3,15
+rice,E1,knn,fc4eb74665066a69,8d266efa6bf51c4b8cb4bb48cbe05f3275f29d429d247acb556f58bd5903697b,42,CPU AMD64 (4 threads),1.9.1,"{""n_neighbors"": 15, ""weights"": ""uniform""}",5,0.930777079962953,0.007093311133391929,0.9323240313730772,8,40

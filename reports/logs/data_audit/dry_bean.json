@@ -1,0 +1,30 @@
+{
+  "dataset": "dry_bean",
+  "raw": 13611,
+  "removed": 68,
+  "clean": 13543,
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRatio",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "Roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "n_features": 16,
+  "source_sha256": "c91a086bb4357e69409d23287ec22be1be9512145cead1d8ca988c918be38fcb",
+  "sha256": "955956ba458b991a8f31f25caea746c167f031ede367884586b622ce782b7ee8",
+  "labels_sha256": "2740ea6b0ef9dff0f0626818430edc35ac22f84bfe4c435070d1672747bcf4e0",
+  "fingerprint": "decimal_exact_before_float64",
+  "group_id_present": false
+}

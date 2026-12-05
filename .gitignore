@@ -1,0 +1,30 @@
+# Local environment, notebook checkpoints, and credentials
+/.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+~$*.docx
+
+# Locally installed agent skills
+/.agents/
+/skills-lock.json
+
+# Downloaded data and fitted estimators
+/data/raw/
+/data/processed/
+/data/splits/
+/models/*.pkl
+
+# Historical runs and regenerable intermediate results
+/reports/history/
+/reports/logs/e1/
+/reports/logs/mlp/
+/reports/predictions/candidates/
+/reports/predictions/e1/
+/reports/predictions/mlp/
+
+# Local submission with student identifiers
+/reports/Bao_cao_phan_loai_giong_nong_san.docx

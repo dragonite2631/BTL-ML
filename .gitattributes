@@ -1,0 +1,5 @@
+*.sh text eol=lf
+
+# Keep the exact bytes referenced by the reproducibility manifests.
+*.csv -text
+/reports/metadata/** -text

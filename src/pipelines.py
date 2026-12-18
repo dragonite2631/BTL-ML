@@ -1,4 +1,4 @@
-"""Classical models and preprocessing shared by the development experiments."""
+"""Classical models and preprocessing shared by every training stage."""
 
 from time import perf_counter
 

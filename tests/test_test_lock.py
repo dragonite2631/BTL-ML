@@ -62,3 +62,29 @@ def test_final_predictions_replay_without_test_or_model(sample_project, monkeypa
     selection_path.write_bytes(selection_path.read_bytes() + b"\n")
     with pytest.raises(ValueError, match="Danh sách chốt"):
         final_evaluation.final_predictions(root)
+
+
+def test_freeze_final_models_writes_once(tmp_path):
+    import shutil
+    import pandas as pd
+    from src.final_evaluation import freeze_final_models
+    from src.source import ROOT
+
+    registry = pd.read_csv(ROOT / "models/index.csv")
+    chosen = registry[registry.selected_by_train_cv.astype(bool)]
+    if not all((ROOT / f).is_file() for f in chosen.file):
+        pytest.skip("Cần chạy notebook 5 để có các mô hình đã fit.")
+    (tmp_path / "configs").mkdir()
+    shutil.copytree(ROOT / "reports/metadata/splits", tmp_path / "reports/metadata/splits")
+    (tmp_path / "models").mkdir()
+    shutil.copy(ROOT / "models/index.csv", tmp_path / "models/index.csv")
+    for f in chosen.file:
+        shutil.copy(ROOT / f, tmp_path / f)
+    table = freeze_final_models(tmp_path)
+    assert list(table.columns) == list(pd.read_csv(ROOT / "configs/final_test_models.csv").columns)
+    assert sorted(table.dataset) == sorted(chosen.dataset)
+    assert all((tmp_path / f).is_file() for f in table.model_file)
+    first = (tmp_path / "configs/final_test_models.csv").read_bytes()
+    (tmp_path / "models/index.csv").write_text("broken")
+    freeze_final_models(tmp_path)
+    assert (tmp_path / "configs/final_test_models.csv").read_bytes() == first

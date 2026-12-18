@@ -1,0 +1,32 @@
+{
+  "written_before": "Chạy bất kỳ ứng viên vòng 2 nào và trước khi mở test lần hai",
+  "evidence": "notebooks/7_model_interpretation.ipynb (chỉ dùng OOF trên train và val)",
+  "hypotheses": {
+    "H1_threshold": {
+      "datasets": ["rice", "raisin"],
+      "why": "Lỗi OOF lệch một chiều: Rice Cammeo→Osmancik 85 so với 72, Raisin Besni→Kecimen 47 so với 28.",
+      "candidate": "Giữ mô hình chốt vòng 1, chọn ngưỡng quyết định bằng CV 3 fold lồng bên trong phần train của mỗi fold ngoài."
+    },
+    "H2_soft_vote": {
+      "datasets": ["rice", "dry_bean", "raisin"],
+      "why": "Các họ mô hình sai ở những mẫu khác nhau (Jaccard lỗi SVM–XGBoost 0,65 ở Dry Bean); XGBoost và MLP sửa được 118 và 81 lỗi OOF của SVM.",
+      "candidate": "Trung bình xác suất SVM (Platt), XGBoost và MLP trung bình 3 seed, trọng số bằng nhau."
+    }
+  },
+  "members": {
+    "rice": {"svm": "svm", "threshold_base": "stack_C1"},
+    "dry_bean": {"svm": "svm"},
+    "raisin": {"svm": "log_svm", "threshold_base": "log_svm"}
+  },
+  "selection": {
+    "challenger": "Ứng viên vòng 2 có macro-F1 CV5 trung bình cao nhất của mỗi bộ.",
+    "replace_champion_if": {
+      "cv5_delta_greater_than": 0.0,
+      "min_fold_wins": 4,
+      "val_delta_at_least": -0.005
+    },
+    "test": "Challenger của cả ba bộ được chấm test đúng một lần, kể cả khi không đạt điều kiện thay thế. Quyết định dùng mô hình nào chỉ theo điều kiện trên, không theo điểm test.",
+    "comparison": "McNemar chính xác trên các cặp bất đồng và bootstrap ghép cặp 5.000 lần cho chênh lệch macro-F1 test."
+  },
+  "fixed": {"seed": 42, "inner_folds": 3, "threshold_grid": "các phân vị 1%..99% của điểm OOF nội bộ", "mlp_seeds": [42, 123, 2026]}
+}

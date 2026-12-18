@@ -1,0 +1,4 @@
+dataset,winner,winner_errors,fixed_by_none,fixed_by_majority,oracle_errors
+rice,stack_C1,157,128,9,128
+dry_bean,svm,599,355,37,355
+raisin,log_svm,75,60,2,60

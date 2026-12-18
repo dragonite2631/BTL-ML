@@ -1,0 +1,2 @@
+dataset,candidate,split_id,val_macro_f1,val_accuracy,model_file,model_sha256,threshold
+dry_bean,soft_vote,44218e0818ee872f8db4e440d9c380e681cf17a68731944db54c0cc3c4877794,0.9443230146337734,0.9353945546838948,models/round2_dry_bean_soft_vote.pkl,cebeff7efb6af2cde93cbb82c5bf54908b7c7cfe78554b57158143a1ecdbd759,

@@ -13,7 +13,34 @@ from src.source import DATASETS, ROOT
 from src.splits import save, sha256, verified_bytes
 
 
+def freeze_final_models(root=ROOT):
+    """Copy each dataset's CV5 winner to models/final_*.pkl and record it before test is opened.
+
+    Never overwrites: once configs/final_test_models.csv exists the selection is frozen.
+    """
+    path = root / "configs/final_test_models.csv"
+    if path.exists():
+        return pd.read_csv(path)
+    registry = pd.read_csv(root / "models/index.csv")
+    winners = registry[registry.selected_by_train_cv.astype(bool)].set_index("dataset")
+    if not winners.index.is_unique or set(winners.index) != set(DATASETS):
+        raise ValueError("models/index.csv phải có đúng một mô hình được chọn cho mỗi bộ.")
+    rows = []
+    for ds, w in winners.iterrows():
+        blob = verified_bytes(root / w.file, w.sha256)
+        manifest = json.loads((root / f"reports/metadata/splits/{ds}_split.json").read_text(encoding="utf-8"))
+        target = f"models/final_{ds}_{w.model}_{w.sha256[:12]}.pkl"
+        save(root / target, blob)
+        rows.append(dict(dataset=ds, model=w.model, train_cv_macro_f1=w.train_cv_macro_f1, train_rows=w.train_rows,
+                         split_id=w.split_id, model_file=target, model_sha256=w.sha256,
+                         test_sha256=manifest["test_sha256"]))
+    table = pd.DataFrame(rows)
+    save(path, table.to_csv(index=False, lineterminator="\n").encode())
+    return table
+
+
 def final_predictions(root=ROOT):
+    freeze_final_models(root)
     selection = (root / "configs/final_test_models.csv").read_bytes()
     winners = pd.read_csv(BytesIO(selection)).set_index("dataset")
     if not winners.index.is_unique or set(winners.index) != set(DATASETS):

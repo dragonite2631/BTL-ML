@@ -1,4 +1,4 @@
-"""Audit MLP fold outputs and compare them to the incumbents selected by NB08b."""
+"""Audit MLP fold outputs and compare them to the incumbents chosen from the CV5 error comparison."""
 
 import json
 from zipfile import ZipFile

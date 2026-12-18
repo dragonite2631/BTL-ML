@@ -1,0 +1,5 @@
+group,n,median_agreement,share_minority
+Cả hai đúng,692,1.0,0.008670520231213872
+Chỉ champion sai,2,0.3666666666666667,1.0
+Chỉ challenger sai,4,0.6,0.25
+Cả hai sai,64,0.23333333333333334,0.984375

@@ -1,0 +1,4 @@
+row_id,nhãn_thật,dự_đoán,mlp_dự_đoán,mlp_p_thật,láng_giềng_cùng_nhãn
+596,Besni,Kecimen,Kecimen,0.060810372,0.0
+648,Besni,Kecimen,Kecimen,0.27057868,0.13333333333333333
+833,Besni,Kecimen,Kecimen,0.21921013,0.13333333333333333

@@ -45,8 +45,9 @@ def approved_split_id(dataset, root=ROOT):
     return _manifest(dataset, root)["split_id"]
 
 
-def load_test(dataset, root=ROOT):
-    if os.environ.get("FINAL_EVAL") != "1":
+def load_test(dataset, root=ROOT, flag="FINAL_EVAL"):
+    # Round 2 opens test under its own flag so that rerunning round 1 cannot trigger it.
+    if os.environ.get(flag) != "1":
         raise PermissionError("Test khóa. Chỉ mở trong phiên đánh giá cuối đã được duyệt.")
     return _partition(dataset, root, "test")
 

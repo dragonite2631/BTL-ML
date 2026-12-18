@@ -1,0 +1,4 @@
+row_id,nhãn_thật,dự_đoán,mlp_dự_đoán,mlp_p_thật,láng_giềng_cùng_nhãn
+1429,Cammeo,Osmancik,Osmancik,0.08003968,0.0
+1603,Cammeo,Osmancik,Osmancik,0.03889662,0.0
+1607,Cammeo,Osmancik,Osmancik,0.033013016,0.0

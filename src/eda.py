@@ -1,4 +1,4 @@
-"""Development-only summaries and plots used by NB03."""
+"""Train-only summaries and plots for notebook 1 (data exploration)."""
 
 from itertools import combinations
 from pathlib import Path
